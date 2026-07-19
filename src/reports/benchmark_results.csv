@@ -1,0 +1,10 @@
+timestamp,model,prompt,ttft_sec,total_latency_sec,token_count,tokens_per_sec,gpu_mem_mb
+2026-07-19T22:03:50.630140,llama3.2:latest,Summarize the water cycle in two sentenc,11.345,12.655,89,68.1,N/A
+2026-07-19T22:03:52.279108,llama3.2:latest,Write a Python function to reverse a str,0.913,1.578,46,69.15,N/A
+2026-07-19T22:03:55.531789,llama3.2:latest,What are three benefits of exercise?,0.884,3.175,157,68.54,N/A
+2026-07-19T22:04:09.731849,gemma3:4b,Summarize the water cycle in two sentenc,13.202,14.113,47,51.81,N/A
+2026-07-19T22:04:21.669741,gemma3:4b,Write a Python function to reverse a str,1.923,11.861,509,51.23,N/A
+2026-07-19T22:04:26.978142,gemma3:4b,What are three benefits of exercise?,2.041,5.258,162,50.35,N/A
+2026-07-19T22:04:38.370391,phi4-mini:latest,Summarize the water cycle in two sentenc,8.903,11.329,135,55.63,N/A
+2026-07-19T22:04:43.474583,phi4-mini:latest,Write a Python function to reverse a str,0.98,5.05,227,55.78,N/A
+2026-07-19T22:04:47.484986,phi4-mini:latest,What are three benefits of exercise?,0.953,3.957,168,55.88,N/A
