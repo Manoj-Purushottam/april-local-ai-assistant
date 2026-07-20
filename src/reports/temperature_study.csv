@@ -1,0 +1,65 @@
+temperature,prompt,valid_json,raw_output
+0.0,Can you find my resume file?,True,"{
+  ""intent"": ""search_file"",
+  ""action"": ""Search for your resume file."",
+  ""confidence"": 0.9,
+  ""ent"
+0.0,Read the contents of notes.txt,True,"{""intent"":""read_file"",""action"":""Read the contents of notes.txt"",""confidence"":1.0,""entities"":{""filena"
+0.0,Summarize the PDF in my downloads folder,True,"{
+  ""intent"": ""summarize_pdf"",
+  ""action"": ""Summarize the PDF in your downloads folder"",
+  ""confiden"
+0.0,What is 245 times 17?,True,"{
+  ""intent"": ""calculate"",
+  ""action"": ""Multiply two numbers"",
+  ""confidence"": 1.0,
+  ""entities"": {}"
+0.0,How's the weather today?,True,"{""intent"":""chat"",""action"":""I'm not sure what you mean by that question."",""confidence"":0.0,""entities"""
+0.0,Rename budget.xlsx to budget_final.xlsx,False,"{
+  ""intent"": ""rename_file"",
+  ""action"": ""Rename budget.xlsx to budget_final.xlsx"",
+  ""confidence"": "
+0.0,"Add 10 and 32, then tell me a joke",False,"{
+  ""intent"": ""calculate"",
+  ""action"": ""Add 10 and 32"",
+  ""confidence"": 1.0,
+  ""entities"": {}
+} {
+  "
+0.0,Open my project report,False,"{""intent"":""read_file"",""action"":""Open your project report"",""confidence"":0.9,""entities"":{}""}"
+0.7,Can you find my resume file?,True,"{
+  ""intent"": ""search_file"",
+  ""action"": ""Search for your resume file."",
+  ""confidence"": 0.9,
+  ""ent"
+0.7,Read the contents of notes.txt,True,"{
+  ""intent"": ""read_file"",
+  ""action"": ""Read the contents of notes.txt"",
+  ""confidence"": 0.99,
+  ""en"
+0.7,Summarize the PDF in my downloads folder,True,"{
+  ""intent"": ""summarize_pdf"",
+  ""action"": ""Summarize the PDF file in your downloads folder."",
+  ""co"
+0.7,What is 245 times 17?,True,"{
+  ""intent"": ""calculate"",
+  ""action"": ""Multiply two numbers"",
+  ""confidence"": 1.0,
+  ""entities"": {}"
+0.7,How's the weather today?,True,"{""intent"":""chat"",""action"":""This is a chat intent"",""confidence"":0,""entities"":{}}"
+0.7,Rename budget.xlsx to budget_final.xlsx,False,"{
+  ""intent"": ""rename_file"",
+  ""action"": ""Rename budget.xlsx to budget_final.xlsx"",
+  ""confidence"": "
+0.7,"Add 10 and 32, then tell me a joke",False,"{
+  ""intent"": ""calculate"",
+  ""action"": ""Add 10 and 32"",
+  ""confidence"": 0.92,
+  ""entities"": {}
+} {
+ "
+0.7,Open my project report,True,"{
+  ""intent"": ""read_file"",
+  ""action"": ""Open your project report"",
+  ""confidence"": 0.9,
+  ""entities"""
